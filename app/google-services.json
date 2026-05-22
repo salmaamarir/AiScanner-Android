@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "772465450887",
+    "project_id": "aiscanner-843d4",
+    "storage_bucket": "aiscanner-843d4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:772465450887:android:01166bf01c3b1bfd3f7d22",
+        "android_client_info": {
+          "package_name": "com.salmaamarir.aiscanner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3qgNXV1J8_dmLQcgdZuL8pbv5tTjKOu8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
